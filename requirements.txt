@@ -1,0 +1,6 @@
+langchain-text-splitters
+langchain-docling
+faiss-cpu langchain-openai
+langchain-community faiss-cpu
+elasticsearch langchain-elasticsearch
+scikit-learn
